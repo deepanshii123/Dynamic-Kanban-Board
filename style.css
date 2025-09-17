@@ -1,0 +1,51 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f6fa;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+}
+
+form {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.board {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.column {
+  background: #fff;
+  padding: 10px;
+  border-radius: 8px;
+  width: 250px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.task-container {
+  min-height: 150px;
+  padding: 5px;
+  border: 2px dashed #ccc;
+  border-radius: 6px;
+}
+
+.task {
+  background: #74b9ff;
+  color: white;
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: grab;
+  transition: transform 0.2s;
+}
+
+.task:active {
+  transform: scale(1.05);
+}

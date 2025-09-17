@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Task Board</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Task Board</h1>
+
+  <!-- Task Form -->
+  <form id="taskForm">
+    <input type="text" id="title" placeholder="Task Title" required />
+    <input type="text" id="desc" placeholder="Description" />
+    <button type="submit">Add Task</button>
+  </form>
+
+  <!-- Columns -->
+  <div class="board">
+    <div class="column" data-status="todo">
+      <h2>To Do</h2>
+      <div class="task-container" id="todo"></div>
+    </div>
+    <div class="column" data-status="inprogress">
+      <h2>In Progress</h2>
+      <div class="task-container" id="inprogress"></div>
+    </div>
+    <div class="column" data-status="done">
+      <h2>Done</h2>
+      <div class="task-container" id="done"></div>
+    </div>
+  </div>
+
+  <!-- Main JS entry -->
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
